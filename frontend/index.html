@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>SmartGrid AI — Control Center</title>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+<!-- TOP BAR -->
+<div id="topbar">
+  <div class="tb-left">
+    <span class="tb-logo">⚡ SmartGrid AI</span>
+    <span class="tb-sub">SUBSTATION-7 · REGION: SOUTH · AI-MONITORING</span>
+  </div>
+  <div class="tb-right">
+    <span><span class="status-dot"></span><span id="sys-status">SYSTEM ONLINE</span></span>
+    <span id="clock">--:--:--</span>
+    <span id="refresh-lbl">DATA: <strong>LIVE</strong></span>
+  </div>
+</div>
+
+<!-- LAYOUT -->
+<div id="layout">
+  <!-- SIDEBAR -->
+  <nav id="sidebar">
+    <div class="nav-section">Detection</div>
+    <div class="nav-item active" data-f="1" onclick="go(1)"><span class="ni">⚡</span><span class="nt">Risk Detection</span></div>
+    <div class="nav-item" data-f="2" onclick="go(2)"><span class="ni">💡</span><span class="nt">Recommendations</span></div>
+    <div class="nav-item" data-f="3" onclick="go(3)"><span class="ni">🗺️</span><span class="nt">Map Route</span></div>
+    <div class="nav-section">Response</div>
+    <div class="nav-item" data-f="4" onclick="go(4)"><span class="ni">📞</span><span class="nt">Emergency</span></div>
+    <div class="nav-item" data-f="5" onclick="go(5)"><span class="ni">🔍</span><span class="nt">Fault Detect</span></div>
+    <div class="nav-item" data-f="6" onclick="go(6)"><span class="ni">📍</span><span class="nt">Fault Locate</span></div>
+    <div class="nav-item" data-f="7" onclick="go(7)"><span class="ni">🧠</span><span class="nt">Cause AI</span></div>
+    <div class="nav-section">Control</div>
+    <div class="nav-item" data-f="8" onclick="go(8)"><span class="ni">🛡️</span><span class="nt">Auto Protect</span></div>
+    <div class="nav-item" data-f="9" onclick="go(9)"><span class="ni">🔄</span><span class="nt">Re-routing</span></div>
+    <div class="nav-item" data-f="10" onclick="go(10)"><span class="ni">🚗</span><span class="nt">EV Control</span></div>
+    <div class="nav-section">Analytics</div>
+    <div class="nav-item" data-f="11" onclick="go(11)"><span class="ni">📊</span><span class="nt">Grid Health</span></div>
+    <div class="nav-item" data-f="12" onclick="go(12)"><span class="ni">🌐</span><span class="nt">Outage Impact</span></div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main id="content">
+    <div class="loading-screen">
+      <div class="loader-ring"></div>
+      <div style="margin-top:16px;font-size:13px;color:var(--muted)">Connecting to grid…</div>
+    </div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
