@@ -5,6 +5,8 @@ const cors       = require('cors');
 const path       = require('path');
 const { initDb } = require('../database/db');
 
+// this is a comment
+
 // Change default port from 3000 to 4000
 const PORT = process.env.PORT || 4000;
 
